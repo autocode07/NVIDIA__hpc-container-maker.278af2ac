@@ -1,0 +1,8 @@
+hpccm.egg-info
+__pycache__
+*.pyc
+.coverage
+Dockerfile*
+Singularity*
+build/
+dist/
